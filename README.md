@@ -22,8 +22,8 @@ New projects from this plan will appear here as they're finished.
 
 ### 🛠️ Tools and skills
 
-**Languages:** C, C++, Rust (learning)
-**Microcontrollers:** STM32 (Cortex-M0+), Raspberry Pi Pico, Arduino
-**Firmware:** bare-metal register drivers, Zephyr RTOS, PlatformIO
-**Peripherals and buses:** GPIO, SPI, UART, I2C, WS2812
-**Debugging:** logic analyzer, ST-LINK, probe-rs
+- **Languages:** C, C++, Rust (learning)
+- **Microcontrollers:** STM32 (Cortex-M0+), Raspberry Pi Pico, Arduino
+- **Firmware:** bare-metal register drivers, Zephyr RTOS, PlatformIO
+- **Peripherals and buses:** GPIO, SPI, UART, I2C, WS2812
+- **Debugging:** logic analyzer, ST-LINK, probe-rs
